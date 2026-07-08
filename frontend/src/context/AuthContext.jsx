@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useState } from 'react';
-import * as api from '../services/api_old';
+import * as api from '../services/api';
 
 // ==========================================================================
-// CONTEXT API — por que usar aqui?
+// CONTEXT API 
 // ==========================================================================
 // Vários componentes da aplicação precisam saber "o usuário está logado?"
 // e "qual é o token JWT?" (a tela de produtos, a barra superior, as rotas
