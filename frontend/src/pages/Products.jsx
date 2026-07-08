@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useAuth } from '../context/AuthContext.jsx';
-import * as api from '../services/api';
+import * as api from '../services/api_old.js';
 import ProductForm from '../components/ProductForm.jsx';
 
 export default function Products() {
