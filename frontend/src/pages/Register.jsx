@@ -24,7 +24,7 @@ export default function Register() {
 
       // Damos um pequeno tempo para o usuário ler a mensagem de sucesso
       // antes de mandá-lo para a tela de login.
-      setTimeout(() => navigate('/login'), 3200);
+      setTimeout(() => navigate('/login'), 2200);
     } catch (err) {
       // O backend responde 400 com { error: "User already exists" }
       // quando o username/email já está cadastrado.
