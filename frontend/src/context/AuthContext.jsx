@@ -20,8 +20,8 @@ const AuthContext = createContext(null);
 // Chave usada para guardar o token no localStorage do navegador.
 // Guardamos no localStorage para que o usuário continue logado mesmo
 // se recarregar a página (F5).
-const STORAGE_KEY = 'cars_neon_token';
-const STORAGE_USER_KEY = 'cars_neon_user';
+const STORAGE_KEY = 'my_neon_token';
+const STORAGE_USER_KEY = 'my_neon_user';
 
 export function AuthProvider({ children }) {
   // Inicializamos o estado já lendo o que estiver salvo no localStorage.
